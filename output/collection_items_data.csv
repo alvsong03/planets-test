@@ -1,2 +1,13 @@
-source_file,item_id,title,date,source_url,phys_format,dig_format,rights
-..\output\item-metadata\item_metadata-cph.3b43255.json,89710983,Silence / Mabel Dwight.,1939-01-01,https://www.loc.gov/item/89710983/,1 print : lithograph.,Image,"No known restrictions on publication. For more information, see Federal Art Project (FAP) Prints  - Rights and Restrictions Information http://hdl.loc.gov/loc.pnp/res.750.fap"
+objectid,parentid,title,creator,date,description,subject,location,source,identifier,format,display_template,filename
+cph.3b43255,,Silence / Mabel Dwight.,Mabel Dwight,1939-01-01,1 print : lithograph.,Image,,,,,,,
+cph.3f05168,,"Curb service 10,000 current books - convenient, free, time saving : Chicago Public Library, Randolph St. corridor.",date,description,subject,location,source,identifier,format,display_template,filename
+cph.3f05183,,"For greater knowledge on more subjects use your library more often",date,description,subject,location,source,identifier,format,display_template,filename
+fsa.8d24709,title,"Daytona Beach, Florida. Bethune-Cookman College. Students in the library reading room",date,description,subject,location,source,identifier,format,display_template,filename
+highsm.20336,title,Noyes Library for Young Children, Kensington, Maryland",date,description,subject,location,source,identifier,format,display_template,filename
+highsm.20497,title,"Handley Library, Winchester, Virginia",date,description,subject,location,source,identifier,format,display_template,filename
+highsm.36052,title,"Even a sculpted gila monster appears to be into reading near a Little Free Library (also known as a ""birdhouse library"") in the modest Dunbar Spring neighborhood of Tucson, Arizona",date,description,subject,location,source,identifier,format,display_template,filename
+highsm.49335,title,"Public library building in the town of Antonito in Conejos County, Colorado, near the New Mexico border",date,description,subject,location,source,identifier,format,display_template,filename
+highsm.51772,title,"The Route 9 Library and Innovation Center in New Castle, Delaware, defines itself as ""a community learning and resource hub""",date,description,subject,location,source,identifier,format,display_template,filename
+npcc.28724,title,"Reading room for blind, Library of Congress, [Washington, D.C.]",date,description,subject,location,source,identifier,format,display_template,filename
+ppmsca.15375,title,"[Reading Room, Billings Memorial Library, University of Vermont, Burlington, Vermont]",date,description,subject,location,source,identifier,format,display_template,filename
+ppmsca.15412,title,"[Carnegie library in Pittsburgh, Pennsylvania]",date,description,subject,location,source,identifier,format,display_template,filename

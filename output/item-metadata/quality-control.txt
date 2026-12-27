@@ -1,0 +1,8 @@
+#  Quality Control
+I expected to upload 12 items to the website.
+I ended up with 12 total because the items I got from the collection were already part of my original 5.
+There was a little confusion with downloading the JSON files into the collection-data-extraction directory and some files
+belonging into the output, item-metadata directories.
+Since I designated my files into the output directory, I only ended up with 12, while my original collection extraction folder
+contained 44 items. With more time, I would have liked to figure out how to set the code to gather items from the collection folder
+instead of the output directory.
